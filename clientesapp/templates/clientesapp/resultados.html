@@ -1,0 +1,16 @@
+{% extends "clientesapp/base.html" %}
+
+{% block contenido %}
+<h2>Resultados de búsqueda</h2>
+
+{% if clientes %}
+<ul>
+    {% for c in clientes %}
+    <li>{{ c.nombre }} {{ c.apellido }} - {{ c.email }}</li>
+    {% endfor %}
+</ul>
+{% else %}
+<p>No se encontraron clientes con ese nombre.</p>
+{% endif %}
+
+{% endblock %}

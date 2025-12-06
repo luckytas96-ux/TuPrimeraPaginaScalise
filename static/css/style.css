@@ -1,0 +1,12 @@
+.hero {
+    height: 70vh;
+    background: linear-gradient(to bottom right, #0d6efd, #6610f2);
+}
+
+.card {
+    border-radius: 12px;
+}
+
+footer {
+    font-size: 0.9rem;
+}

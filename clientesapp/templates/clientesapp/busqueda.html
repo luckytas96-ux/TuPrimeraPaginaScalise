@@ -1,0 +1,9 @@
+{% extends "clientesapp/base.html" %}
+
+{% block contenido %}
+<h2>Buscar Cliente</h2>
+<form method="GET" action="/resultados/">
+    <input type="text" name="nombre" placeholder="Nombre">
+    <button type="submit">Buscar</button>
+</form>
+{% endblock %}
