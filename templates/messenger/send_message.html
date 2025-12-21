@@ -1,0 +1,18 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h1>Enviar mensaje</h1>
+
+<form method="post">
+    {% csrf_token %}
+    <select name="receiver">
+        {% for u in users %}
+            <option value="{{ u.id }}">{{ u.username }}</option>
+        {% endfor %}
+    </select>
+    <br><br>
+    <textarea name="body"></textarea>
+    <br><br>
+    <button type="submit">Enviar</button>
+</form>
+{% endblock %}

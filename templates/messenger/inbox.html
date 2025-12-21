@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h1>Mensajes</h1>
+
+{% if messages %}
+    {% for m in messages %}
+        <p><strong>{{ m.sender }}</strong>: {{ m.body }}</p>
+    {% endfor %}
+{% else %}
+    <p>No tenés mensajes.</p>
+{% endif %}
+
+<a href="{% url 'messenger:send' %}">Enviar mensaje</a>
+{% endblock %}

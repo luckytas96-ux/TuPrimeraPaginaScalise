@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h1>{{ page.title }}</h1>
+<h3>{{ page.subtitle }}</h3>
+
+{% if page.image %}
+    <img src="{{ page.image.url }}" width="300">
+{% endif %}
+
+<p>{{ page.content|safe }}</p>
+
+{% if user == page.author %}
+    <a href="{% url 'pages:update' page.slug %}">Editar</a>
+    <a href="{% url 'pages:delete' page.slug %}">Borrar</a>
+{% endif %}
+{% endblock %}
