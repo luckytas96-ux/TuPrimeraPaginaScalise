@@ -41,29 +41,30 @@ El diseño utiliza Bootstrap y herencia de templates.
 1. Clonar el repositorio:
 
 git clone https://github.com/TU_USUARIO/TuPrimeraPaginaScalise.git
-Crear y activar entorno virtual:
+
+2. Crear y activar entorno virtual:
 
 python -m venv venv
-source venv/bin/activate   # Windows: venv\Scripts\activate
+source venv/bin/activate
 
-2. Instalar dependencias:
+3. Instalar dependencias:
 
 pip install -r requirements.txt
 
-3. Ejecutar migraciones:
+4. Ejecutar migraciones:
 
 python manage.py makemigrations
 python manage.py migrate
 
-4. Crear superusuario:
+5. Crear superusuario:
 
 python manage.py createsuperuser
 
-5. Levantar el servidor:
+6. Levantar el servidor:
 
 python manage.py runserver
 
-6. Abrir en el navegador:
+7. Abrir en el navegador:
 
 http://127.0.0.1:8000/
 
